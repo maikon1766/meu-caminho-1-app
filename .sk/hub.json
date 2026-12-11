@@ -1,0 +1,24 @@
+{
+  "titulo": "Meu-Caminho (1)",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "Meu-Caminho-11-12-A/index.html",
+      "nome": "Meu Caminho",
+      "desc": "",
+      "on": true,
+      "icone": "Meu-Caminho-11-12-A/icons/icon.svg"
+    },
+    {
+      "path": "Meu-Caminho-11-12-A/meu-caminho-um-arquivo.html",
+      "nome": "Meu Caminho",
+      "desc": "",
+      "on": false,
+      "icone": "Meu-Caminho-11-12-A/icons/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
